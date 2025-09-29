@@ -141,9 +141,9 @@ export default function ServicesCarousel() {
 
   const handleCardTouch = (index: number) => {
     if (activeCard === index) {
-      setActiveCard(null) // Se já está ativo, desativa
+      setActiveCard(null)
     } else {
-      setActiveCard(index) // Ativa o card tocado
+      setActiveCard(index) 
     }
   }
 
@@ -225,7 +225,7 @@ export default function ServicesCarousel() {
                         <p className="text-white text-sm leading-relaxed mb-6 max-w-xs">{service.description}</p>
                         <AnimatedFlightButton
                           className="bg-[#FF674A] text-white px-4 py-2 md:px-6 md:py-2 hover:bg-[#e55a42] transition-colors duration-400 font-medium text-sm"
-                          href="https://wa.me/5541925165995?text=Olá! Gostaria de saber mais sobre os serviços da Peakalika Turismo!"
+                          href="https://wa.me/41987856236?text=Olá! Gostaria de saber mais sobre os serviços da Peakalika Turismo!"
                         >
                           SAIBA MAIS
                         </AnimatedFlightButton>
@@ -242,7 +242,7 @@ export default function ServicesCarousel() {
                         <p className="text-white text-sm leading-relaxed mb-4">{service.description}</p>
                         <AnimatedFlightButton
                           className="bg-[#FF674A] text-white px-4 py-2 hover:bg-[#e55a42] transition-colors duration-400 font-medium text-sm"
-                          href="https://wa.me/5541925165995?text=Olá! Gostaria de saber mais sobre os serviços da Peakalika Turismo!"
+                          href="https://wa.me/41987856236?text=Olá! Gostaria de saber mais sobre os serviços da Peakalika Turismo!"
                         >
                           SAIBA MAIS
                         </AnimatedFlightButton>

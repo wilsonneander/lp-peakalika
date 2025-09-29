@@ -9,6 +9,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  output: 'export', // 🚀 habilita export estático (gera pasta out/)
 }
 
 export default nextConfig

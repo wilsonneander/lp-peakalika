@@ -144,7 +144,7 @@ export default function CustomChat() {
 
       // Redireciona para WhatsApp após 2 segundos
       setTimeout(() => {
-        const phoneNumber = "5541925165995" // Substitua pelo número real
+        const phoneNumber = "5541987856236" // Substitua pelo número real
         const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(service.message)}`
         window.open(whatsappUrl, "_blank")
       }, 2000)

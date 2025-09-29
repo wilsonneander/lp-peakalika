@@ -37,7 +37,7 @@ export default function VisaSection() {
               <div className="hidden lg:block">
                 <AnimatedFlightButton
                   className="bg-[#ff8b19] text-white px-8 py-3 font-semibold uppercase tracking-wide hover:bg-[#e37155] hover:shadow-lg transition-all duration-300"
-                  href="https://wa.me/5541925165995?text=Olá! Preciso de ajuda com assessoria de vistos. Podem me orientar sobre o processo?"
+                  href="https://wa.me/41987856236?text=Olá! Preciso de ajuda com assessoria de vistos. Podem me orientar sobre o processo?"
                 >
                   FALE COM NOSSO CONSULTOR
                 </AnimatedFlightButton>
